@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF生成测试</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .content {
+            padding: 20px;
+            background: white;
+            border: 1px solid #ddd;
+        }
+        button {
+            padding: 10px 20px;
+            background: #10b981;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #059669;
+        }
+        h1 { color: #333; }
+        h2 { color: #666; margin-top: 20px; }
+        .info { background: #eff6ff; padding: 15px; border-radius: 4px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📄 PDF生成测试工具</h1>
+        <div class="info">
+            <strong>测试说明：</strong><br>
+            点击下方按钮测试PDF生成功能。如果成功，浏览器会自动下载PDF文件。
+        </div>
+        
+        <div id="test-content" class="content">
+            <h1>个人简历测试</h1>
+            <h2>个人简介</h2>
+            <p>这是一个测试文档，用于验证PDF生成功能是否正常工作。</p>
+            
+            <h2>联系方式</h2>
+            <ul>
+                <li>邮箱: test@example.com</li>
+                <li>电话: 138-0000-0000</li>
+            </ul>
+            
+            <h2>技能栈</h2>
+            <ul>
+                <li>Vue3 / Vue2 (精通)</li>
+                <li>React (熟练)</li>
+                <li>JavaScript / TypeScript (精通)</li>
+            </ul>
+            
+            <h2>工作经历</h2>
+            <p><strong>高级前端工程师 | ABC科技有限公司</strong></p>
+            <ul>
+                <li>负责公司核心产品的前端架构设计与开发</li>
+                <li>使用Vue3 + TypeScript重构老旧项目</li>
+                <li>带领5人前端团队</li>
+            </ul>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button onclick="testPDF()">🎯 测试PDF生成</button>
+            <button onclick="testWithStyling()">🎨 测试带样式的PDF</button>
+        </div>
+
+        <div id="result" style="margin-top: 20px; padding: 10px; background: #f0f0f0; border-radius: 4px; display: none;"></div>
+    </div>
+
+    <script>
+        function showResult(message, isError = false) {
+            const resultDiv = document.getElementById('result');
+            resultDiv.style.display = 'block';
+            resultDiv.style.background = isError ? '#fee' : '#efe';
+            resultDiv.style.color = isError ? '#c00' : '#080';
+            resultDiv.innerHTML = message;
+        }
+
+        function testPDF() {
+            showResult('正在生成PDF...');
+            
+            const element = document.getElementById('test-content');
+            const opt = {
+                margin: 10,
+                filename: '测试简历.pdf',
+                image: { type: 'jpeg', quality: 0.95 },
+                html2canvas: { 
+                    scale: 2,
+                    useCORS: true,
+                    logging: false,
+                    backgroundColor: '#ffffff'
+                },
+                jsPDF: { 
+                    unit: 'mm', 
+                    format: 'a4', 
+                    orientation: 'portrait' 
+                }
+            };
+
+            html2pdf()
+                .set(opt)
+                .from(element)
+                .save()
+                .then(() => {
+                    showResult('✅ PDF生成成功！文件已下载。');
+                })
+                .catch((error) => {
+                    showResult('❌ PDF生成失败: ' + error.message, true);
+                    console.error('PDF生成错误:', error);
+                });
+        }
+
+        function testWithStyling() {
+            showResult('正在生成带样式的PDF...');
+            
+            const element = document.getElementById('test-content');
+            
+            // 临时添加样式
+            const originalStyle = element.getAttribute('style');
+            element.style.padding = '20px';
+            element.style.background = '#ffffff';
+            element.style.fontFamily = 'Arial, sans-serif';
+            element.style.lineHeight = '1.6';
+            
+            const opt = {
+                margin: 15,
+                filename: '测试简历_带样式.pdf',
+                image: { type: 'jpeg', quality: 0.95 },
+                html2canvas: { 
+                    scale: 2,
+                    useCORS: true,
+                    logging: false,
+                    backgroundColor: '#ffffff'
+                },
+                jsPDF: { 
+                    unit: 'mm', 
+                    format: 'a4', 
+                    orientation: 'portrait' 
+                }
+            };
+
+            html2pdf()
+                .set(opt)
+                .from(element)
+                .save()
+                .then(() => {
+                    showResult('✅ 带样式的PDF生成成功！文件已下载。');
+                    // 恢复原始样式
+                    if (originalStyle !== null) {
+                        element.setAttribute('style', originalStyle);
+                    } else {
+                        element.removeAttribute('style');
+                    }
+                })
+                .catch((error) => {
+                    showResult('❌ PDF生成失败: ' + error.message, true);
+                    console.error('PDF生成错误:', error);
+                    // 恢复原始样式
+                    if (originalStyle !== null) {
+                        element.setAttribute('style', originalStyle);
+                    } else {
+                        element.removeAttribute('style');
+                    }
+                });
+        }
+
+        // 页面加载时自动测试
+        window.addEventListener('load', () => {
+            console.log('PDF测试页面已加载，html2pdf.js可用:', typeof html2pdf !== 'undefined');
+        });
+    </script>
+</body>
+</html>
