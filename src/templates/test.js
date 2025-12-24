@@ -8,9 +8,9 @@ export const testTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: wangxj@example.com
-- 📱 电话: 137-6543-2109
-- 💻 GitHub: github.com/wangxj-test
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 137-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 深圳市南山区
 
 ## 🎓 教育背景

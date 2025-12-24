@@ -8,9 +8,9 @@ AI算法工程师，5年深度学习研发经验，专注于计算机视觉和�
 
 ## 📞 联系方式
 
-- 📧 邮箱: liuyang@example.com
-- 📱 电话: 135-6666-7777
-- 💻 GitHub: github.com/liuyang-ai
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 135-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 北京市朝阳区
 
 ## 🎓 教育背景

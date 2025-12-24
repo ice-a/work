@@ -8,9 +8,9 @@ export const designTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: lixh@example.com
-- 📱 电话: 138-9876-5432
-- 💻 Dribbble: dribbble.com/lixh
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 138-xxxx-xxxx
+- 💻 Dribbble: dribbble.com/ice-a
 - 🏠 地址: 上海市徐汇区
 
 ## 🎓 教育背景

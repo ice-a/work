@@ -8,9 +8,9 @@ export const frontendTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: liming@example.com
-- 📱 电话: 138-1234-5678
-- 💻 GitHub: github.com/liming
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 138-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 上海市浦东新区
 
 ## 🎓 教育背景

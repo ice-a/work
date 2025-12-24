@@ -8,9 +8,9 @@ export const dataTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: chenxiaohua@example.com
-- 📱 电话: 136-7890-1234
-- 💻 LinkedIn: linkedin.com/in/chenxiaohua
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 136-xxxx-xxxx
+- 💻 LinkedIn: linkedin.com/ice-a
 - 🏠 地址: 杭州市西湖区
 
 ## 🎓 教育背景

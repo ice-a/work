@@ -8,9 +8,9 @@ export const backendTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: wangqiang@example.com
-- 📱 电话: 139-8765-4321
-- 💻 GitHub: github.com/wangqiang
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 139-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 深圳市南山区
 
 ## 🎓 教育背景

@@ -8,9 +8,9 @@ export const productTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: zhangxiaoming@example.com
-- 📱 电话: 139-1234-5678
-- 💻 GitHub: github.com/zhangxiaoming
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 139-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 北京市朝阳区
 
 ## 🎓 教育背景

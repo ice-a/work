@@ -8,9 +8,9 @@ export const marketingTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: zhangxf@example.com
-- 📱 电话: 138-2345-6789
-- 💻 LinkedIn: linkedin.com/in/zhangxf
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 138-xxxx-xxxx
+- 💻 LinkedIn: linkedin.com/ice-a
 - 🏠 地址: 上海市黄浦区
 
 ## 🎓 教育背景

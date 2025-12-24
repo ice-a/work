@@ -8,9 +8,9 @@ export const crawlingTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: chenming@example.com
-- 📱 电话: 136-9999-8888
-- 💻 GitHub: github.com/chenming-reverse
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 136-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 杭州市余杭区
 
 ## 🎓 教育背景

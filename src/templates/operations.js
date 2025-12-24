@@ -8,9 +8,9 @@ export const operationsTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: lxl@example.com
-- 📱 电话: 135-2345-6789
-- 💻 微信: lxl_operations
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 135-xxxx-xxxx
+- 💻 微信: github.com/ice-a
 - 🏠 地址: 北京市海淀区
 
 ## 🎓 教育背景

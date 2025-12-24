@@ -8,9 +8,9 @@ export const mobileTemplate = {
 
 ## 📞 联系方式
 
-- 📧 邮箱: zhangwei@example.com
-- 📱 电话: 137-1111-2222
-- 💻 GitHub: github.com/zhangwei
+- 📧 邮箱: leebigshan@gmail.com
+- 📱 电话: 137-xxxx-xxxx
+- 💻 GitHub: github.com/ice-a
 - 🏠 地址: 北京市海淀区
 
 ## 🎓 教育背景
